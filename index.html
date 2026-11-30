@@ -15,95 +15,70 @@
 <meta property="og:locale" content="ja_JP">
 <link rel="icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&amp;family=BIZ+UDPGothic:wght@400;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#ffffff}
-a{color:#2F6420}a:hover{color:#123524}
-.tg-input{width:100%;box-sizing:border-box;border:1px solid #C8D4B8;border-radius:10px;padding:14px 16px;font-size:16px;font-family:inherit;background:#ffffff;color:#333}
-.tg-input:focus{outline:2px solid #3E7B27;outline-offset:1px}
-.tg-burger{display:none}
-.tg-mbar{display:none}
-.tg-mmenu a{display:block;padding:16px 4px;border-bottom:1px solid #E6ECDD;color:#2B3A2B;text-decoration:none;font-weight:700}
-@media (max-width: 860px){
-.tg-nav{display:none !important}
-.tg-burger{display:flex !important}
-.tg-mbar{display:grid !important}
-.tg-topbar{display:none !important}
-.tg-logo{height:44px !important}
-.tg-hero{padding:40px 20px 56px !important;gap:32px !important}
-.tg-hero-copy p br{display:none}
-.tg-hero-img{min-height:280px !important}
-.tg-hero-badge{left:12px !important;bottom:12px !important;padding:12px 16px !important}
-.tg-sec{padding-left:20px !important;padding-right:20px !important}
-.tg-recruit{padding:36px 24px !important}
-.tg-recruit-sec{padding:72px 20px !important}
-.tg-dl{grid-template-columns:84px minmax(0,1fr) !important;padding:8px 20px 16px !important;font-size:14px !important}
-.tg-form{padding:28px 20px !important}
-.tg-footer{padding-bottom:120px !important}
-.tg-tl{grid-template-columns:minmax(0,1fr) !important}
-.tg-tl-end{align-items:flex-start !important;text-align:left !important}
-.tg-cnt{gap:8px !important}
-.tg-pstats{grid-template-columns:minmax(0,1fr) !important}
-.tg-pstats > div{flex-direction:row !important;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:12px !important}
-.tg-portal{padding:36px 20px !important;border-radius:24px !important}
-.tg-portal .tg-twocol > a{order:-1}
-.tg-cnt > div{padding:20px 6px !important;border-radius:20px !important}
-.tg-cnt .tg-cn{font-size:30px !important}
-.tg-cnt p{font-size:12px !important}
-.tg-cnt > div > span:first-child{width:40px !important;height:40px !important}
-.tg-hero-copy h1{font-size:34px !important}
-.tg-twocol{grid-template-columns:minmax(0,1fr) !important}
-.tg-sec{padding-top:72px !important;padding-bottom:72px !important}
-.tg-h2{font-size:28px !important}
+body{margin:0;background:#FAFBF6}
+a{color:#2F6420}a:hover{color:#1F3A1A}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #E9B949;outline-offset:2px}
+.r2-input{width:100%;box-sizing:border-box;border:1px solid #C9D3BE;border-radius:10px;padding:14px 16px;font-size:17px;font-family:inherit;background:#ffffff;color:#1F3A1A}
+.r2-burger{display:none}
+.r2-mmenu a{display:block;padding:16px 4px;border-bottom:1px solid #DDE4D3;color:#1F3A1A;text-decoration:none;font-weight:700}
+.r2-mbar{display:none}
+@media (max-width: 900px){
+.r2-nav,.r2-top{display:none !important}
+.r2-burger{display:flex !important}
+.r2-mbar{display:grid !important}
+.r2-two,.r2-three,.r2-four,.r2-row{grid-template-columns:minmax(0,1fr) !important}
+.r2-cal{grid-template-columns:repeat(7,minmax(0,1fr)) !important}
+.r2-h1{font-size:34px !important}
+.r2-h2{font-size:27px !important}
+.r2-sec{padding-left:20px !important;padding-right:20px !important;padding-top:72px !important;padding-bottom:72px !important}
+.r2-big{font-size:60px !important}
+.r2-line{display:none !important}
+.r2-vr{border-left:none !important;padding-left:0 !important;border-top:1px solid #DDE4D3;padding-top:24px}
+.r2-heroimg{min-height:300px !important}
+.r2-vr2{border-left:none !important;border-top:1px solid #3C5A33}
+.r2-dl{grid-template-columns:88px minmax(0,1fr) !important;font-size:15px !important}
+.r2-foot{padding-bottom:120px !important}
+.r2-msg span{display:inline !important}.r2-msg br{display:none}
 }
+@media (prefers-reduced-motion: reduce){*{transition:none !important}}
 html{scroll-behavior:smooth}
-[id]{scroll-margin-top:100px}
-*,*::before,*::after{box-sizing:border-box}
-img{max-width:100%}
-.tg-burger .ic-close{display:none}
-.tg-burger.is-open .ic-close{display:block}
-.tg-burger.is-open .ic-open{display:none}
-@media (min-width: 861px){.tg-mmenu{display:none !important}}
-.tg-form-status{margin:0;text-align:center;font-weight:700;border-radius:12px;padding:14px 16px}
-.tg-form-status[data-state="ok"]{background:#F4F8EC;color:#2F6420}
-.tg-form-status[data-state="error"]{background:#FCEEEE;color:#9B1C1C}
-.tg-msg-p span{display:inline-block}
-@media (max-width: 860px){.tg-msg-p span{display:inline !important}.tg-msg-p br{display:none}}
+[id]{scroll-margin-top:96px}
+.r2-burger .ic-close{display:none}.r2-burger.is-open .ic-close{display:block}.r2-burger.is-open .ic-open{display:none}
+@media (min-width: 901px){.r2-mmenu{display:none !important}}
+.tg-form-status{margin:0;font-weight:700;border-radius:10px;padding:14px 16px}
+.tg-form-status[data-state="ok"]{background:#EEF2E8;color:#2F6420}
+.tg-form-status[data-state="error"]{background:#FBEAEA;color:#8F1D16}
 .tg-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 </style>
 </head>
 <body>
-<div style="font-family: 'Noto Sans JP', 'Yu Gothic', sans-serif; color: #3A3F3A; line-height: 1.8; font-size: 16px; background: #ffffff">
-
-<!-- ===== Top bar ===== -->
-<div class="tg-topbar" style="background: #85A947; color: #123524; font-size: 13px; font-weight: 500">
-<div style="max-width: 1200px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
-<span>熊本の老人ホーム・介護施設探しの<strong>無料</strong>相談窓口</span>
-<span style="display: flex; gap: 20px; flex-wrap: wrap"><span>TEL 096-288-2115（9:00〜19:00）</span><a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="color: #123524; font-weight: 700">公式LINEでもご相談受付中</a></span>
+<div style="font-family: 'BIZ UDPGothic', sans-serif; font-size: 17px; line-height: 1.85; color: #1F3A1A; background: #FAFBF6">
+<div class="r2-top" style="background: #1F3A1A; color: #E3EADA; font-size: 14px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span>熊本の老人ホーム・介護施設探しの<strong style="color: #E9B949">無料</strong>相談窓口</span>
+<span style="display: flex; gap: 24px; flex-wrap: wrap"><span>TEL 096-288-2115（9:00〜19:00）</span><a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="color: #E3EADA; font-weight: 700">公式LINEでもご相談受付中</a></span>
 </div>
 </div>
-
-<!-- ===== Header ===== -->
-<header style="background: #ffffff; border-bottom: 1px solid #E6ECDD; position: sticky; top: 0; z-index: 40">
-<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #2B3A2B">
-<img src="/assets/img/logo.png" class="tg-logo" alt="テツナグ 老人ホーム紹介センター" style="height: 58px; width: auto; display: block">
-</a>
-<nav class="tg-nav" aria-label="グローバルナビゲーション" style="display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="#reason" style="color: #3A3F3A; text-decoration: none">選ばれる理由</a>
-<a href="#service" style="color: #3A3F3A; text-decoration: none">事業内容</a>
-<a href="#flow" style="color: #3A3F3A; text-decoration: none">ご利用の流れ</a>
-<a href="#company" style="color: #3A3F3A; text-decoration: none">会社案内</a>
-<a href="/news/" style="color: #3A3F3A; text-decoration: none">お知らせ</a>
-<a href="/recruit/" style="color: #3A3F3A; text-decoration: none">採用情報</a>
-<a href="#contact" style="background: #3E7B27; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 999px; font-weight: 700">お問い合わせ</a>
+<header style="background: #ffffff; border-bottom: 1px solid #DDE4D3; position: sticky; top: 0; z-index: 40">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" style="display: block"><img src="/assets/img/logo.png" alt="テツナグ 老人ホーム紹介センター" style="height: 52px; width: auto; display: block"></a>
+<nav class="r2-nav" aria-label="グローバルナビゲーション" style="display: flex; align-items: center; gap: 26px; font-size: 16px; font-weight: 700">
+<a href="#reason" style="color: #1F3A1A; text-decoration: none">選ばれる理由</a>
+<a href="#service" style="color: #1F3A1A; text-decoration: none">事業内容</a>
+<a href="#flow" style="color: #1F3A1A; text-decoration: none">ご利用の流れ</a>
+<a href="#company" style="color: #1F3A1A; text-decoration: none">会社案内</a>
+<a href="/news/" style="color: #1F3A1A; text-decoration: none">お知らせ</a>
+<a href="/recruit/" style="color: #1F3A1A; text-decoration: none">採用情報</a>
+<a href="#contact" style="background: #3E7B27; color: #ffffff; text-decoration: none; padding: 12px 22px; border-radius: 10px">お問い合わせ</a>
 </nav>
-<button type="button" class="tg-burger" aria-label="メニューを開閉" aria-expanded="false" aria-controls="tg-mmenu" style="width: 48px; height: 48px; border-radius: 12px; border: 1px solid #C8D4B8; background: #ffffff; align-items: center; justify-content: center; cursor: pointer; padding: 0">
-<svg class="ic-close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#123524" stroke-width="2.2" stroke-linecap="round"/></svg>
-<svg class="ic-open" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="#123524" stroke-width="2.2" stroke-linecap="round"/></svg>
+<button type="button" class="r2-burger" aria-label="メニューを開閉" aria-expanded="false" aria-controls="r2-mmenu" style="width: 48px; height: 48px; border-radius: 10px; border: 1px solid #C9D3BE; background: #ffffff; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+<svg class="ic-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F3A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+<svg class="ic-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F3A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
 </button>
 </div>
-<nav id="tg-mmenu" class="tg-mmenu" hidden aria-label="スマートフォン用メニュー" style="padding: 4px 20px 20px; background: #ffffff; border-top: 1px solid #E6ECDD">
+<nav id="r2-mmenu" class="r2-mmenu" hidden aria-label="スマートフォン用メニュー" style="padding: 4px 20px 20px; background: #ffffff; border-top: 1px solid #DDE4D3">
 <a href="#reason">選ばれる理由</a>
 <a href="#service">事業内容</a>
 <a href="#flow">ご利用の流れ</a>
@@ -111,479 +86,287 @@ img{max-width:100%}
 <a href="#company">会社案内</a>
 <a href="/recruit/">採用情報</a>
 <a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener">老人ホームナビで施設を探す ↗</a>
-<a href="#contact" style="margin-top: 16px; border: none; background: #3E7B27; color: #ffffff; text-align: center; border-radius: 999px">無料で相談する</a>
+<a href="#contact" style="margin-top: 16px; border: none; background: #3E7B27; color: #ffffff; text-align: center; border-radius: 12px">無料で相談する</a>
 </nav>
 </header>
-
-<!-- ===== Hero ===== -->
-<section id="top" style="background: #F4F8EC; position: relative; overflow: hidden">
-<div class="tg-twocol tg-hero" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 96px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center">
-<div class="tg-hero-copy" style="display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.2em; font-size: 14px">KUMAMOTO / NURSING HOME CONSULTATION</p>
-<h1 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 52px; line-height: 1.4; color: #123524">未来をつなぐ、<br>家族の笑顔のために。</h1>
-<p style="margin: 0; font-size: 17px; color: #3A3F3A">老人ホーム・介護施設選びに迷ったら、テツナグにご相談ください。<br>熊本に根ざした私たちが、ご本人とご家族に寄り添い、<br>ぴったりの住まい探しをお手伝いします。</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px">
-<a href="#contact" style="background: #3E7B27; color: #ffffff; text-decoration: none; padding: 18px 32px; border-radius: 999px; font-weight: 700; font-size: 16px">無料で相談する →</a>
-<a href="#flow" style="background: #ffffff; color: #2F6420; text-decoration: none; padding: 18px 32px; border-radius: 999px; font-weight: 700; font-size: 16px; border: 2px solid #85A947">ご利用の流れを見る</a>
+<section id="top" class="r2-sec" style="padding: 72px 28px 88px">
+<div class="r2-two" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 6fr 5fr; gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 26px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Kumamoto / Nursing home consultation</p>
+<h1 class="r2-h1" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 58px; line-height: 1.4; letter-spacing: 0.01em">未来をつなぐ、<br>家族の笑顔のために。</h1>
+<p style="margin: 0; font-size: 18px; color: #3F473C; max-width: 34em">老人ホーム・介護施設選びに迷ったら、テツナグにご相談ください。熊本に根ざした私たちが、ご本人とご家族に寄り添い、ぴったりの住まい探しをお手伝いします。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#contact"  style="background: #3E7B27; color: #ffffff; border: 2px solid #3E7B27; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 12px; display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box">無料で相談する →</a><a href="#flow"  style="background: #ffffff; color: #1F3A1A; border: 2px solid #3E7B27; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 12px; display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box">ご利用の流れを見る</a></div>
+<p style="margin: 0; font-size: 16px; font-weight: 700; color: #2F6420">お電話 096-288-2115　／　<a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener">公式LINEでもOK</a></p>
 </div>
-<p style="margin: 0; font-size: 15px; color: #2F6420; font-weight: 700">お電話 096-288-2115　／　<a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="color: #2F6420">公式LINEでもOK</a></p>
-</div>
-<div class="tg-hero-img" style="position: relative; min-height: 440px">
-<img src="/assets/img/hero.jpg" alt="車いすの女性と介護スタッフが笑顔で並ぶ様子" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% center; border-radius: 200px 200px 32px 200px; display: block">
-<div class="tg-hero-badge" style="position: absolute; left: -16px; bottom: 28px; background: #ffffff; border-radius: 20px; padding: 18px 24px; box-shadow: 0 10px 30px rgba(18,53,36,0.12); display: flex; flex-direction: column; gap: 2px">
-<span style="font-size: 13px; color: #5B665B">老人ホーム紹介サービス</span>
-<span style="font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 22px; color: #123524">ご利用は<span style="color: #3E7B27">完全無料</span></span>
+<div class="r2-heroimg" style="position: relative; min-height: 480px">
+<img src="/assets/img/hero.jpg" alt="車いすの女性と介護スタッフが笑顔で並ぶ様子" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% center; border-radius: 28px; display: block">
+<div style="position: absolute; left: 20px; bottom: 20px; background: #E9B949; color: #1F3A1A; border-radius: 14px; padding: 14px 20px; display: flex; flex-direction: column; line-height: 1.4">
+<span style="font-size: 14px">老人ホーム紹介サービス</span>
+<span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 24px">ご利用は完全無料</span>
 </div>
 </div>
 </div>
 </section>
-
-<!-- ===== REASON ===== -->
-<section id="reason" class="tg-sec" style="padding: 112px 24px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">REASON</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 36px; color: #123524">テツナグが選ばれる4つの理由</h2>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px">
-<div style="background: #F4F8EC; border-radius: 24px; padding: 36px 28px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 44px; color: #85A947; line-height: 1">01</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #ffffff; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 21px; color: #123524">熊本に特化</h3>
-<p style="margin: 0; font-size: 15px">熊本を中心に、地域の老人ホーム・介護施設の特徴や魅力をわかりやすくお伝えします。</p>
-</div>
-<div style="background: #F4F8EC; border-radius: 24px; padding: 36px 28px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 44px; color: #85A947; line-height: 1">02</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #ffffff; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="8" r="2.5"></circle><circle cx="17.5" cy="8" r="2.5"></circle><path d="M2.5 19a4 4 0 0 1 8 0"></path><path d="M13.5 19a4 4 0 0 1 8 0"></path><path d="M10.5 4.5h3"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 21px; color: #123524">対面での丁寧なヒアリング</h3>
-<p style="margin: 0; font-size: 15px">お一人おひとりの暮らしやご希望に寄り添うため、直接お会いしてじっくりお話を伺います。</p>
-</div>
-<div style="background: #F4F8EC; border-radius: 24px; padding: 36px 28px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 44px; color: #85A947; line-height: 1">03</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #ffffff; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 4V3h6v1"></path><path d="M8.5 13l2.5 2.5 4.5-5"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 21px; color: #123524">見学から契約までサポート</h3>
-<p style="margin: 0; font-size: 15px">施設見学の手配からご契約まで、ご不安な点に一つひとつお応えしながら伴走します。</p>
-</div>
-<div style="background: #F4F8EC; border-radius: 24px; padding: 36px 28px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 44px; color: #85A947; line-height: 1">04</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #ffffff; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="2.2"></circle><circle cx="5" cy="10" r="2"></circle><circle cx="19" cy="10" r="2"></circle><path d="M8.5 20a3.5 3.5 0 0 1 7 0"></path><path d="M2 19a3 3 0 0 1 5-2.2"></path><path d="M22 19a3 3 0 0 0-5-2.2"></path><path d="M7.5 9.5L10 7.5M16.5 9.5L14 7.5"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 21px; color: #123524">地域とのつながり</h3>
-<p style="margin: 0; font-size: 15px">「心のこもった介護」と「地域とのつながり」を大切に、熊本の介護の未来を支えます。</p>
+<section id="reason" class="r2-sec" style="padding: 96px 28px; background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Reason</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">テツナグが選ばれる4つの理由</h2></div>
+<div class="r2-four" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px">
+<div class="" style="display: flex; flex-direction: column; gap: 14px; padding-left: 0px; border-left: none">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 40px; color: #85A947; line-height: 1">01</span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg></div>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.5">熊本に特化</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">熊本を中心に、地域の老人ホーム・介護施設の特徴や魅力をわかりやすくお伝えします。</p>
+</div><div class="r2-vr" style="display: flex; flex-direction: column; gap: 14px; padding-left: 28px; border-left: 1px solid #DDE4D3">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 40px; color: #85A947; line-height: 1">02</span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="6.5" cy="8" r="2.5"></circle><circle cx="17.5" cy="8" r="2.5"></circle><path d="M2.5 19a4 4 0 0 1 8 0"></path><path d="M13.5 19a4 4 0 0 1 8 0"></path><path d="M10.5 4.5h3"></path></svg></div>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.5">対面での丁寧なヒアリング</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">お一人おひとりの暮らしやご希望に寄り添うため、直接お会いしてじっくりお話を伺います。</p>
+</div><div class="r2-vr" style="display: flex; flex-direction: column; gap: 14px; padding-left: 28px; border-left: 1px solid #DDE4D3">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 40px; color: #85A947; line-height: 1">03</span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 4V3h6v1"></path><path d="M8.5 13l2.5 2.5 4.5-5"></path></svg></div>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.5">見学から契約までサポート</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">施設見学の手配からご契約まで、ご不安な点に一つひとつお応えしながら伴走します。</p>
+</div><div class="r2-vr" style="display: flex; flex-direction: column; gap: 14px; padding-left: 28px; border-left: 1px solid #DDE4D3">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 40px; color: #85A947; line-height: 1">04</span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="6" r="2.2"></circle><circle cx="5" cy="10" r="2"></circle><circle cx="19" cy="10" r="2"></circle><path d="M8.5 20a3.5 3.5 0 0 1 7 0"></path><path d="M2 19a3 3 0 0 1 5-2.2"></path><path d="M22 19a3 3 0 0 0-5-2.2"></path></svg></div>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.5">地域とのつながり</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">「心のこもった介護」と「地域とのつながり」を大切に、熊本の介護の未来を支えます。</p>
 </div>
 </div>
 </div>
 </section>
-
-<!-- ===== NUMBERS ===== -->
-<section id="numbers" class="tg-sec" style="padding: 112px 24px; background: #F4F8EC">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">NUMBERS</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 36px; color: #123524">数字で見るテツナグ</h2>
-<p style="margin: 0; font-size: 15px">ご相談からご入居、その後の暮らしまで。これまでの歩みを数字でご紹介します。</p>
+<section id="numbers" class="r2-sec" style="padding: 96px 28px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Numbers</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">数字で見るテツナグ</h2><p style="margin: 0; color: #3F473C">ご相談からご入居、その後の暮らしまで。これまでの歩みを数字でご紹介します。</p></div>
+<figure id="r2-speed" style="margin: 0; background: #ffffff; border: 1px solid #DDE4D3; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<span style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #85A947">Speed</p><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 24px">ご相談から入居決定まで、平均</span></span>
+<span style="display: flex; align-items: baseline; gap: 6px"><span class="r2-big" style="font-weight: 700; font-size: 80px; line-height: 1; color: #3E7B27"><span data-count="19.1" data-dec="1">19.1</span></span><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 28px">日</span></span>
+</figcaption>
+<div class="r2-cal" role="img" aria-label="21日間のカレンダー。2日目に初回のご提案、9日目に初回の見学、19日目に入居決定" style="display: grid; grid-template-columns: repeat(21, minmax(0, 1fr)); gap: 6px">
+<div data-day="1" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">1</div><div data-day="2" data-kind="mark" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #E9B949; color: #1F3A1A">2</div><div data-day="3" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">3</div><div data-day="4" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">4</div><div data-day="5" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">5</div><div data-day="6" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">6</div><div data-day="7" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">7</div><div data-day="8" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">8</div><div data-day="9" data-kind="mark" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #E9B949; color: #1F3A1A">9</div><div data-day="10" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">10</div><div data-day="11" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">11</div><div data-day="12" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">12</div><div data-day="13" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">13</div><div data-day="14" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">14</div><div data-day="15" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">15</div><div data-day="16" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">16</div><div data-day="17" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">17</div><div data-day="18" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #3E7B27; color: #ffffff">18</div><div data-day="19" data-kind="end" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #1F3A1A; color: #ffffff">19</div><div data-day="20" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #EEF2E8; color: #5E665A">20</div><div data-day="21" style="height: 52px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; transition: background-color 160ms ease; background: #EEF2E8; color: #5E665A">21</div>
 </div>
-
-<div data-anim="s" style="background: #ffffff; border-radius: 28px; padding: 40px 36px; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
-<div style="display: flex; align-items: center; gap: 16px">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></span>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #85A947; letter-spacing: 0.2em; font-size: 13px">SPEED</p>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 22px; color: #123524">ご相談から入居決定まで、平均</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 32px; font-size: 16px">
+<span style="display: inline-flex; align-items: center; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 4px; background: #E9B949; display: inline-block"></span>初回のご提案まで　平均1.6日</span><span style="display: inline-flex; align-items: center; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 4px; background: #E9B949; display: inline-block"></span>初回の見学まで　平均8.6日</span><span style="display: inline-flex; align-items: center; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 4px; background: #1F3A1A; display: inline-block"></span>入居決定まで　平均19.1日</span>
+<span style="background: #3E7B27; color: #ffffff; font-size: 14px; font-weight: 700; padding: 3px 12px; border-radius: 6px">最短3日の実績あり</span>
 </div>
+</figure>
+<div class="r2-two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; background: #1F3A1A; color: #E3EADA; border-radius: 20px; overflow: hidden">
+<div style="padding: 36px 36px 32px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #85A947">Result</p><h3 style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 22px; color: #ffffff">退院期限内の入居決定率</h3>
+<span class="r2-big" style="font-weight: 700; font-size: 80px; line-height: 1.05; color: #E9B949"><span data-count="95.6" data-dec="1">95.6</span><span style="font-size: 32px">%</span></span>
+<p style="margin: 0; font-size: 16px">病院の退院期限内に退院し、施設へのご入居に至った割合です。</p>
 </div>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 6px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 88px"><span data-count="19.1" data-dec="1">19.1</span></span><span style="font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; color: #123524; font-size: 28px">日</span></p>
-</div>
-<div style="position: relative; padding: 9px 0">
-<div style="height: 10px; border-radius: 999px; background: #DCE8C6; overflow: hidden"><div data-bar="100" style="height: 100%; width: 100%; background: #3E7B27; border-radius: 999px"></div></div>
-<span style="position: absolute; top: 50%; left: 8.4%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: #ffffff; border: 4px solid #3E7B27"></span><span style="position: absolute; top: 50%; left: 45.0%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: #ffffff; border: 4px solid #3E7B27"></span><span style="position: absolute; top: 50%; left: 100.0%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: #ffffff; border: 4px solid #3E7B27"></span>
-</div>
-<div class="tg-tl" style="display: grid; grid-template-columns: 45fr 35fr 20fr; gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #4A554A">初回のご提案まで</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 2px"><span style="font-size: 13px; color: #4A554A">平均</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 30px"><span data-count="1.6" data-dec="1">1.6</span></span><span style="font-weight: 700; color: #123524">日</span></p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #4A554A">初回の見学まで</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 2px"><span style="font-size: 13px; color: #4A554A">平均</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 30px"><span data-count="8.6" data-dec="1">8.6</span></span><span style="font-weight: 700; color: #123524">日</span></p>
-</div>
-<div class="tg-tl-end" style="display: flex; flex-direction: column; gap: 4px; align-items: flex-end; text-align: right">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #4A554A">入居決定まで</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 2px"><span style="font-size: 13px; color: #4A554A">平均</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 30px"><span data-count="19.1" data-dec="1">19.1</span></span><span style="font-weight: 700; color: #123524">日</span></p>
-<p style="margin: 0; display: inline-flex; background: #3E7B27; color: #ffffff; font-size: 13px; font-weight: 700; padding: 3px 12px; border-radius: 999px">最短3日の実績あり</p>
+<div class="r2-vr2" style="padding: 36px 36px 32px; display: flex; flex-direction: column; gap: 10px; border-left: 1px solid #3C5A33">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #85A947">After</p><h3 style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 22px; color: #ffffff">入居継続率</h3>
+<span class="r2-big" style="font-weight: 700; font-size: 80px; line-height: 1.05; color: #E9B949"><span data-count="94.6" data-dec="1">94.6</span><span style="font-size: 32px">%</span></span>
+<p style="margin: 0; font-size: 16px">ご紹介した施設で、今も暮らしを続けておられる方の割合です。</p>
 </div>
 </div>
+<div class="r2-three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; border-top: 1px solid #DDE4D3; border-bottom: 1px solid #DDE4D3; padding: 28px 0">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700">ご相談件数</span><span><span style="font-weight: 700; font-size: 52px; color: #3E7B27; line-height: 1.1"><span data-count="253" data-dec="0">253</span></span> 件</span></div>
+<div class="r2-vr" style="display: flex; flex-direction: column; gap: 4px; border-left: 1px solid #DDE4D3; padding-left: 28px"><span style="font-weight: 700">施設見学数</span><span><span style="font-weight: 700; font-size: 52px; color: #3E7B27; line-height: 1.1"><span data-count="297" data-dec="0">297</span></span> 件</span><span style="font-size: 14px; color: #5E665A">（複数施設の見学を含む）</span></div>
+<div class="r2-vr" style="display: flex; flex-direction: column; gap: 4px; border-left: 1px solid #DDE4D3; padding-left: 28px"><span style="font-weight: 700">ご入居件数</span><span><span style="font-weight: 700; font-size: 52px; color: #3E7B27; line-height: 1.1"><span data-count="93" data-dec="0">93</span></span> 件</span></div>
 </div>
-
-<div class="tg-twocol" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
-<div data-anim="r1" style="background: #ffffff; border-radius: 28px; padding: 40px 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
-<div style="position: relative; width: 168px; height: 168px; flex: none">
-<svg viewBox="0 0 120 120" width="168" height="168" role="img" aria-label="退院期限内の入居決定率 95.6%"><circle cx="60" cy="60" r="52" fill="none" stroke="#DCE8C6" stroke-width="11"></circle><circle cx="60" cy="60" r="52" fill="none" stroke="#3E7B27" stroke-width="11" stroke-linecap="round" stroke-dasharray="326.73" style="stroke-dashoffset: 14.38" data-ring="95.6" data-c="326.73" transform="rotate(-90 60 60)"></circle></svg>
-<div aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: baseline; justify-content: center; padding-top: 62px; gap: 2px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 40px"><span data-count="95.6" data-dec="1">95.6</span></span><span style="font-weight: 700; color: #123524; font-size: 18px">%</span></div>
-</div>
-<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V7h8v14"></path><path d="M7 9.5v3M5.5 11h3"></path><path d="M5.5 16h3"></path><path d="M13 21v-6l4-3.5 4 3.5v6"></path><path d="M11 5.5l3-2.5 2 1.6"></path></svg></span>
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #85A947; letter-spacing: 0.2em; font-size: 13px">RESULT</p>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 21px; color: #123524">退院期限内の入居決定率</h3>
-<p style="margin: 0; font-size: 14px">病院の退院期限内に退院し、施設へのご入居に至った割合です。</p>
-</div>
-</div>
-<div data-anim="r2" style="background: #ffffff; border-radius: 28px; padding: 40px 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
-<div style="position: relative; width: 168px; height: 168px; flex: none">
-<svg viewBox="0 0 120 120" width="168" height="168" role="img" aria-label="入居継続率 94.6%"><circle cx="60" cy="60" r="52" fill="none" stroke="#DCE8C6" stroke-width="11"></circle><circle cx="60" cy="60" r="52" fill="none" stroke="#3E7B27" stroke-width="11" stroke-linecap="round" stroke-dasharray="326.73" style="stroke-dashoffset: 17.64" data-ring="94.6" data-c="326.73" transform="rotate(-90 60 60)"></circle></svg>
-<div aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: baseline; justify-content: center; padding-top: 62px; gap: 2px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 40px"><span data-count="94.6" data-dec="1">94.6</span></span><span style="font-weight: 700; color: #123524; font-size: 18px">%</span></div>
-</div>
-<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M12 17.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8z"></path></svg></span>
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #85A947; letter-spacing: 0.2em; font-size: 13px">AFTER</p>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 21px; color: #123524">入居継続率</h3>
-<p style="margin: 0; font-size: 14px">ご紹介した施設で、今も暮らしを続けておられる方の割合です。</p>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #85A947">Profile</p><h3 style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 24px">ご相談いただいた方のプロフィール</h3><p style="margin: 0; color: #3F473C">要介護度の高い方のご相談にも、数多く対応しています。</p></div>
+<div class="r2-four" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; align-items: end">
+<div><span style="display: block; font-weight: 700">平均年齢</span><span style="font-weight: 700; font-size: 44px; color: #3E7B27"><span data-count="81.7" data-dec="1">81.7</span></span> 歳</div>
+<div><span style="display: block; font-weight: 700">平均要介護度</span>要介護 <span style="font-weight: 700; font-size: 44px; color: #3E7B27"><span data-count="3.2" data-dec="1">3.2</span></span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700">要介護4〜5の方</span><span><span style="font-weight: 700; font-size: 30px; color: #3E7B27"><span data-count="31.2" data-dec="1">31.2</span></span>%</span></span><div style="height: 10px; border-radius: 5px; background: #E3EADA; overflow: hidden"><div data-bar="31.2" style="height: 100%; width: 31.2%; background: #3E7B27"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700">女性 <span style="color: #3E7B27; font-size: 24px"><span data-count="64.8" data-dec="1">64.8</span></span>%</span><span style="font-weight: 700">男性 <span style="color: #85A947; font-size: 24px"><span data-count="35.2" data-dec="1">35.2</span></span>%</span></span><div style="height: 10px; border-radius: 5px; background: #85A947; overflow: hidden"><div data-bar="64.8" style="height: 100%; width: 64.8%; background: #3E7B27"></div></div></div>
 </div>
 </div>
-</div>
-
-<div data-anim="c" class="tg-cnt" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
-<div style="background: #ffffff; border-radius: 28px; padding: 40px 36px; padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"></path></svg></span>
-<p style="margin: 0; font-weight: 700; color: #123524">ご相談件数</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 4px"><span class="tg-cn" style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 52px"><span data-count="253" data-dec="0">253</span></span><span style="font-weight: 700; color: #123524; font-size: 18px">件</span></p>
-</div>
-<div style="background: #ffffff; border-radius: 28px; padding: 40px 36px; padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l7-2v18"></path><path d="M11 9h6v12"></path><path d="M7 8h1M7 12h1M7 16h1M14 13h1M14 17h1"></path><circle cx="18" cy="6" r="3"></circle><path d="M20.2 8.2L22 10"></path></svg></span>
-<p style="margin: 0; font-weight: 700; color: #123524">施設見学数</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 4px"><span class="tg-cn" style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 52px"><span data-count="297" data-dec="0">297</span></span><span style="font-weight: 700; color: #123524; font-size: 18px">件</span></p>
-<p style="margin: 0; font-size: 13px; color: #4A554A">（複数施設の見学を含む）</p></div>
-<div style="background: #ffffff; border-radius: 28px; padding: 40px 36px; padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><circle cx="12" cy="13.5" r="2"></circle><path d="M8.5 20c.5-2 1.8-3 3.5-3s3 1 3.5 3"></path></svg></span>
-<p style="margin: 0; font-weight: 700; color: #123524">ご入居件数</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 4px"><span class="tg-cn" style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 52px"><span data-count="93" data-dec="0">93</span></span><span style="font-weight: 700; color: #123524; font-size: 18px">件</span></p>
-</div>
-</div>
-
-<div data-anim="pf" style="background: #ffffff; border-radius: 28px; padding: 40px 36px; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; align-items: center; gap: 16px">
-<span style="width: 56px; height: 56px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20a7 7 0 0 1 14 0"></path></svg></span>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #85A947; letter-spacing: 0.2em; font-size: 13px">PROFILE</p>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 22px; color: #123524">ご相談いただいた方のプロフィール</h3>
-<p style="margin: 0; font-size: 14px">要介護度の高い方のご相談にも、数多く対応しています。</p>
-</div>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 40px; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-weight: 700; color: #123524; display: flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="10" cy="5" r="2.2"></circle><path d="M10 8v6l-2 6"></path><path d="M10 14l2.5 6"></path><path d="M10 10l-3 2"></path><path d="M10 10l3.5 1.5V21"></path></svg>平均年齢</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 4px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 48px"><span data-count="81.7" data-dec="1">81.7</span></span><span style="font-weight: 700; color: #123524; font-size: 18px">歳</span></p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-weight: 700; color: #123524; display: flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="10" cy="16" r="5"></circle><circle cx="9" cy="4" r="1.8"></circle><path d="M9 7v5h6l2.5 5H20"></path><path d="M9 9.5h4"></path></svg>平均要介護度</p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 4px"><span style="font-weight: 700; color: #123524; font-size: 18px">要介護</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 48px"><span data-count="3.2" data-dec="1">3.2</span></span></p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 8px"><span style="font-weight: 700; color: #123524; display: inline-flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="10" cy="16" r="5"></circle><circle cx="9" cy="4" r="1.8"></circle><path d="M9 7v5h6l2.5 5H20"></path><path d="M9 9.5h4"></path></svg>要介護4〜5の方</span><span style="display: inline-flex; align-items: baseline; gap: 2px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 32px"><span data-count="31.2" data-dec="1">31.2</span></span><span style="font-weight: 700; color: #123524">%</span></span></p>
-<div style="height: 10px; border-radius: 999px; background: #DCE8C6; overflow: hidden"><div data-bar="31.2" style="height: 100%; width: 31.2%; background: #3E7B27; border-radius: 999px"></div></div>
-</div>
-<div style="display: flex; align-items: center; gap: 18px; min-width: 240px">
-<svg viewBox="0 0 120 120" width="112" height="112" role="img" aria-label="女性64.8% 男性35.2%" style="flex: none"><circle cx="60" cy="60" r="44" fill="none" stroke="#A3C962" stroke-width="18"></circle><circle cx="60" cy="60" r="44" fill="none" stroke="#3E7B27" stroke-width="18" stroke-dasharray="179.15 276.46" data-donut="64.8" data-c="276.46" transform="rotate(-90 60 60)"></circle></svg>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; display: flex; align-items: baseline; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #3E7B27; display: inline-block"></span><span style="font-weight: 700; color: #123524; white-space: nowrap">女性</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 28px"><span data-count="64.8" data-dec="1">64.8</span></span><span style="font-weight: 700; color: #123524">%</span></p>
-<p style="margin: 0; display: flex; align-items: baseline; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #A3C962; display: inline-block"></span><span style="font-weight: 700; color: #123524; white-space: nowrap">男性</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; line-height: 1; font-size: 28px"><span data-count="35.2" data-dec="1">35.2</span></span><span style="font-weight: 700; color: #123524">%</span></p>
-</div>
-</div>
-</div>
-</div>
-
-<p style="margin: 0; text-align: center; font-size: 12px; color: #4A554A">※ 集計期間：2025年8月〜2026年7月（当社調べ）</p>
+<p style="margin: 0; font-size: 13px; color: #5E665A">※ 集計期間：2025年8月〜2026年7月（当社調べ）</p>
 </div>
 </section>
-
-<!-- ===== WORRIES ===== -->
-<section class="tg-sec" style="padding: 104px 24px; background: #123524; color: #ffffff">
-<div class="tg-twocol" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center; position: relative">
+<section class="r2-sec" style="padding: 96px 28px; background: #FBF3DC">
+<div class="r2-two" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 5fr 6fr; gap: 56px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Worries</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">そのお悩み、<br>ひとりで抱えていませんか？</h2><p style="margin: 0; color: #3F473C">施設選びは、ご本人にとってもご家族にとっても大きな決断です。<br>どんな小さなことでも、テツナグにお聞かせください。</p></div>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #E6D9A8"><li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #E6D9A8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 18px; font-weight: 700">何から始めればいいのか分からない</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #E6D9A8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 18px; font-weight: 700">施設ごとの費用やサービスの違いが分かりにくい</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #E6D9A8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 18px; font-weight: 700">見学で何を確認すればいいのか不安</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #E6D9A8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 18px; font-weight: 700">家族だけで決めてしまっていいのか迷っている</span></li><li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-top: 1px solid #E6D9A8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 18px; font-weight: 700">急ぎで入居先を探さなければならない</span></li></ul>
+</div>
+</section>
+<section id="service" class="r2-sec" style="padding: 96px 28px; background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Service</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">事業内容</h2></div>
+<div class="r2-two" style="display: grid; grid-template-columns: 6fr 5fr; gap: 48px; align-items: center">
+<img src="/assets/img/care.jpg" alt="車いすの女性と介護スタッフ" style="width: 100%; height: 380px; object-fit: cover; object-position: center 30%; border-radius: 24px; display: block">
 <div style="display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #A3C962; letter-spacing: 0.25em; font-size: 14px">WORRIES</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 38px; line-height: 1.5">そのお悩み、<br>ひとりで抱えていませんか？</h2>
-<p style="margin: 0; color: #DCE8C6">施設選びは、ご本人にとってもご家族にとっても大きな決断です。<br>どんな小さなことでも、テツナグにお聞かせください。</p>
-</div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px">
-<li style="background: rgba(255,255,255,0.08); border: 1px solid rgba(163,201,98,0.4); border-radius: 16px; padding: 18px 22px; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10" stroke="#A3C962" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>何から始めればいいのか分からない</li>
-<li style="background: rgba(255,255,255,0.08); border: 1px solid rgba(163,201,98,0.4); border-radius: 16px; padding: 18px 22px; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10" stroke="#A3C962" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>施設ごとの費用やサービスの違いが分かりにくい</li>
-<li style="background: rgba(255,255,255,0.08); border: 1px solid rgba(163,201,98,0.4); border-radius: 16px; padding: 18px 22px; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10" stroke="#A3C962" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>見学で何を確認すればいいのか不安</li>
-<li style="background: rgba(255,255,255,0.08); border: 1px solid rgba(163,201,98,0.4); border-radius: 16px; padding: 18px 22px; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10" stroke="#A3C962" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>家族だけで決めてしまっていいのか迷っている</li>
-<li style="background: rgba(255,255,255,0.08); border: 1px solid rgba(163,201,98,0.4); border-radius: 16px; padding: 18px 22px; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10" stroke="#A3C962" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>急ぎで入居先を探さなければならない</li>
-</ul>
-</div>
-</section>
-
-<!-- ===== SERVICE ===== -->
-<section id="service" class="tg-sec" style="padding: 112px 24px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">SERVICE</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 36px; color: #123524">事業内容</h2>
-</div>
-<div class="tg-twocol" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px">
-<div style="border: 1px solid #E0E8D4; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
-<img src="/assets/img/care.jpg" alt="車いすの女性と介護スタッフ" style="width: 100%; height: 280px; object-fit: cover; object-position: center 30%; display: block">
-<div style="padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 24px; color: #123524">老人ホーム紹介事業</h3>
-<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #3E7B27; color: #ffffff; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">ご利用無料</span><span style="background: #F4F8EC; color: #2F6420; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">施設のご紹介</span><span style="background: #F4F8EC; color: #2F6420; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">見学の手配</span><span style="background: #F4F8EC; color: #2F6420; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">ご契約サポート</span></div>
-<p style="margin: 0; font-size: 15px">高齢者の方とそのご家族に、必要な介護サービスや生活支援が充実した老人ホーム・介護施設をご紹介します。対面でのヒアリングでご希望やご予算、暮らし方を丁寧に伺い、見学の手配からご契約までしっかりサポート。ご相談から施設のご紹介まで、ご利用は無料です。</p>
-<p style="margin: 0; font-size: 13px; color: #5B665B">高齢者住まい事業者団体連合会「紹介事業 届出公表制度」届出番号：24-0863</p>
+<h3 style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 30px">老人ホーム紹介事業</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #3E7B27; color: #ffffff; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">ご利用無料</span><span style="background: #EEF2E8; color: #2F6420; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">施設のご紹介</span><span style="background: #EEF2E8; color: #2F6420; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">見学の手配</span><span style="background: #EEF2E8; color: #2F6420; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">ご契約サポート</span></div>
+<p style="margin: 0; color: #3F473C">高齢者の方とそのご家族に、必要な介護サービスや生活支援が充実した老人ホーム・介護施設をご紹介します。対面でのヒアリングでご希望やご予算、暮らし方を丁寧に伺い、見学の手配からご契約までしっかりサポート。ご相談から施設のご紹介まで、ご利用は無料です。</p>
+<p style="margin: 0; font-size: 14px; color: #5E665A">高齢者住まい事業者団体連合会「紹介事業 届出公表制度」届出番号：24-0863</p>
 </div>
 </div>
-<div style="border: 1px solid #E0E8D4; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
-<img src="/assets/img/staff.jpg" alt="笑顔の介護スタッフ" style="width: 100%; height: 280px; object-fit: cover; object-position: center 25%; display: block">
-<div style="padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 24px; color: #123524">人材紹介事業</h3>
-<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #F4F8EC; color: #2F6420; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">看護師</span><span style="background: #F4F8EC; color: #2F6420; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">介護士</span><span style="background: #F4F8EC; color: #2F6420; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 999px">保育士</span><span style="background: #ffffff; color: #2F6420; border: 1px dashed #85A947; font-size: 13px; font-weight: 700; padding: 3px 14px; border-radius: 999px">ほか幅広い職種に対応</span></div>
-<p style="margin: 0; font-size: 15px">看護師・介護士・保育士をはじめ、医療・介護・福祉・保育など、地域の暮らしを支えるさまざまなエッセンシャルワーカーの方の就職・転職をサポートします。熊本の医療・介護・保育の現場と、そこで働きたい方の想いをつなぎ、お一人おひとりに合った職場をご紹介します。</p>
-<p style="margin: 0; font-size: 13px; color: #5B665B">有料職業紹介事業 許可番号：43-ユ-300300</p>
+<div class="r2-two" style="display: grid; grid-template-columns: 5fr 6fr; gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 30px">人材紹介事業</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #EEF2E8; color: #2F6420; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">看護師</span><span style="background: #EEF2E8; color: #2F6420; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">介護士</span><span style="background: #EEF2E8; color: #2F6420; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 6px">保育士</span><span style="color: #2F6420; border: 1px dashed #85A947; font-size: 14px; font-weight: 700; padding: 3px 14px; border-radius: 6px">ほか幅広い職種に対応</span></div>
+<p style="margin: 0; color: #3F473C">看護師・介護士・保育士をはじめ、医療・介護・福祉・保育など、地域の暮らしを支えるさまざまなエッセンシャルワーカーの方の就職・転職をサポートします。熊本の医療・介護・保育の現場と、そこで働きたい方の想いをつなぎ、お一人おひとりに合った職場をご紹介します。</p>
+<p style="margin: 0; font-size: 14px; color: #5E665A">有料職業紹介事業 許可番号：43-ユ-300300</p>
 </div>
-</div>
+<img src="/assets/img/staff.jpg" alt="笑顔の介護スタッフ" style="width: 100%; height: 380px; object-fit: cover; object-position: center 25%; border-radius: 24px; display: block">
 </div>
 </div>
 </section>
-
-<!-- ===== PORTAL ===== -->
-<section id="portal" class="tg-sec" style="padding: 0 24px 112px">
-<div style="max-width: 1200px; margin: 0 auto; background: #F4F8EC; border-radius: 32px; padding: 56px 48px" class="tg-portal">
-<div class="tg-twocol" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">PORTAL SITE</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 32px; color: #123524; line-height: 1.5">熊本の老人ホームを、<br>ご自身でも探せます。</h2>
-<p style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 700; font-size: 20px; color: #3E7B27">テツナグ 熊本老人ホームナビ</p>
-<p style="margin: 0; font-size: 15px">熊本県内の老人ホーム・介護施設を、エリア・施設の種類・月額費用から検索できるポータルサイトを運営しています。気になる施設が見つかったら、そのまま地元の相談員に無料でご相談いただけます。</p>
-<div class="tg-pstats" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
-<div style="display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; background: #ffffff; border-radius: 16px">
-<span style="font-size: 13px; font-weight: 700; color: #4A554A">掲載施設数</span>
-<span style="display: flex; align-items: baseline; gap: 4px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; font-size: 32px; line-height: 1.1">1,037</span><span style="font-weight: 700; color: #123524">件</span></span>
-<span style="font-size: 12px; color: #4A554A">2026年11月時点</span></div>
-<div style="display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; background: #ffffff; border-radius: 16px">
-<span style="font-size: 13px; font-weight: 700; color: #4A554A">施設の種類</span>
-<span style="display: flex; align-items: baseline; gap: 4px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; font-size: 32px; line-height: 1.1">7</span><span style="font-weight: 700; color: #123524">種類</span></span>
+<section id="portal" class="r2-sec" style="padding: 0 28px 96px; background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; border: 1px solid #DDE4D3; border-radius: 28px; padding: 48px; display: flex; flex-direction: column; gap: 36px; background: #FAFBF6">
+<div class="r2-two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Portal site</p>
+<h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 32px; line-height: 1.5; color: #1F3A1A">熊本の老人ホームを、<br>ご自身でも探せます。</h2>
+<p style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 22px; color: #3E7B27">テツナグ 熊本老人ホームナビ</p>
+<p style="margin: 0; color: #3F473C">熊本県内の老人ホーム・介護施設を、エリア・施設の種類・月額費用から検索できるポータルサイトを運営しています。気になる施設が見つかったら、そのまま地元の相談員に無料でご相談いただけます。</p>
+<div class="r2-three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="display: flex; flex-direction: column"><span style="font-size: 14px; color: #5E665A">掲載施設数</span><span><span style="font-weight: 700; font-size: 30px; color: #3E7B27">1,037</span> 件</span><span style="font-size: 12px; color: #5E665A">2026年11月時点</span></div><div style="display: flex; flex-direction: column"><span style="font-size: 14px; color: #5E665A">施設の種類</span><span><span style="font-weight: 700; font-size: 30px; color: #3E7B27">7</span> 種類</span></div><div style="display: flex; flex-direction: column"><span style="font-size: 14px; color: #5E665A">対応エリア</span><span><span style="font-weight: 700; font-size: 30px; color: #3E7B27">熊本県</span> 全域</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://tetsunagu-home.jp/search/" target="_blank" rel="noopener" style="background: #3E7B27; color: #ffffff; border: 2px solid #3E7B27; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 12px; display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box">施設を探す ↗</a><a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener" style="background: #ffffff; color: #1F3A1A; border: 2px solid #3E7B27; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 12px; display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box">サイトを見る ↗</a></div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; background: #ffffff; border-radius: 16px">
-<span style="font-size: 13px; font-weight: 700; color: #4A554A">対応エリア</span>
-<span style="display: flex; align-items: baseline; gap: 4px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; font-size: 32px; line-height: 1.1">熊本県</span><span style="font-weight: 700; color: #123524">全域</span></span>
+<a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener" aria-label="テツナグ 熊本老人ホームナビを開く" style="display: block; border-radius: 16px; overflow: hidden; border: 1px solid #DDE4D3; background: #ffffff"><img src="/assets/img/portal.jpg" alt="テツナグ 熊本老人ホームナビのトップページ" style="width: 100%; height: auto; display: block"></a>
 </div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px">
-<a href="https://tetsunagu-home.jp/search/" target="_blank" rel="noopener" style="background: #3E7B27; color: #ffffff; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 700">施設を探す ↗</a>
-<a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 700; border: 2px solid #85A947">サイトを見る ↗</a>
-</div>
-</div>
-<a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener" aria-label="テツナグ 熊本老人ホームナビを開く" style="display: block; text-decoration: none; background: #ffffff; border-radius: 18px; overflow: hidden; box-shadow: 0 16px 40px rgba(18,53,36,0.14)">
-<span style="display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #E9F0DC"><span style="width: 10px; height: 10px; border-radius: 50%; background: #ffffff"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #ffffff"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #ffffff"></span><span style="margin-left: 8px; font-size: 12px; color: #4A554A; font-family: 'Quicksand', sans-serif">tetsunagu-home.jp</span></span>
-<img src="/assets/img/portal.jpg" alt="テツナグ 熊本老人ホームナビのトップページ" style="width: 100%; height: auto; display: block">
-</a>
-</div>
-<div style="margin-top: 40px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span style="font-weight: 700; color: #123524; min-width: 112px">エリアから探す</span><a href="https://tetsunagu-home.jp/area/kumamoto-chuo/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">中央区</a><a href="https://tetsunagu-home.jp/area/kumamoto-kita/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">北区</a><a href="https://tetsunagu-home.jp/area/kumamoto-minami/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">南区</a><a href="https://tetsunagu-home.jp/area/kumamoto-higashi/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">東区</a><a href="https://tetsunagu-home.jp/area/kumamoto-nishi/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">西区</a><a href="https://tetsunagu-home.jp/area/kenhoku/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">県北</a><a href="https://tetsunagu-home.jp/area/kenou/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">県央</a><a href="https://tetsunagu-home.jp/area/kennan/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">県南</a><a href="https://tetsunagu-home.jp/area/amakusa-area/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">天草</a></div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span style="font-weight: 700; color: #123524; min-width: 112px">種類から探す</span><a href="https://tetsunagu-home.jp/type/kaigo/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">介護付き有料老人ホーム</a><a href="https://tetsunagu-home.jp/type/jutaku/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">住宅型有料老人ホーム</a><a href="https://tetsunagu-home.jp/type/sakoju/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">サービス付き高齢者向け住宅</a><a href="https://tetsunagu-home.jp/type/grouphome/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">グループホーム</a><a href="https://tetsunagu-home.jp/type/kourei/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">高齢者住宅（賃貸）</a><a href="https://tetsunagu-home.jp/type/tokuyou/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">特別養護老人ホーム</a><a href="https://tetsunagu-home.jp/type/roken/" target="_blank" rel="noopener" style="background: #ffffff; color: #2F6420; border: 1px solid #C8D4B8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px">介護老人保健施設</a></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span style="font-weight: 700; min-width: 120px">エリアから探す</span><a href="https://tetsunagu-home.jp/area/kumamoto-chuo/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">中央区</a><a href="https://tetsunagu-home.jp/area/kumamoto-kita/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">北区</a><a href="https://tetsunagu-home.jp/area/kumamoto-minami/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">南区</a><a href="https://tetsunagu-home.jp/area/kumamoto-higashi/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">東区</a><a href="https://tetsunagu-home.jp/area/kumamoto-nishi/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">西区</a><a href="https://tetsunagu-home.jp/area/kenhoku/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">県北</a><a href="https://tetsunagu-home.jp/area/kenou/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">県央</a><a href="https://tetsunagu-home.jp/area/kennan/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">県南</a><a href="https://tetsunagu-home.jp/area/amakusa-area/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">天草</a></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span style="font-weight: 700; min-width: 120px">種類から探す</span><a href="https://tetsunagu-home.jp/type/kaigo/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">介護付き有料老人ホーム</a><a href="https://tetsunagu-home.jp/type/jutaku/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">住宅型有料老人ホーム</a><a href="https://tetsunagu-home.jp/type/sakoju/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">サービス付き高齢者向け住宅</a><a href="https://tetsunagu-home.jp/type/grouphome/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">グループホーム</a><a href="https://tetsunagu-home.jp/type/kourei/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">高齢者住宅（賃貸）</a><a href="https://tetsunagu-home.jp/type/tokuyou/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">特別養護老人ホーム</a><a href="https://tetsunagu-home.jp/type/roken/" target="_blank" rel="noopener" style="color: #1F3A1A; text-decoration: none; font-size: 15px; padding: 8px 16px; border: 1px solid #DDE4D3; border-radius: 8px; background: #ffffff">介護老人保健施設</a></div>
 </div>
 </div>
 </section>
-
-<!-- ===== FLOW ===== -->
-<section id="flow" class="tg-sec" style="padding: 112px 24px; background: #F4F8EC">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">FLOW</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 36px; color: #123524">ご利用の流れ</h2>
-<p style="margin: 0; font-size: 18px; font-weight: 700; color: #3E7B27">ご相談からご契約まで、ご利用は完全無料です。</p>
-<p style="margin: 0; font-size: 15px">ご本人からでも、ご家族からでもご相談いただけます。</p>
-</div>
-<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
-<li style="background: #ffffff; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="background: #3E7B27; color: #ffffff; font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 13px; padding: 4px 14px; border-radius: 999px">STEP 01</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path><path d="M15 3.5a6 6 0 0 1 5.5 5.5"></path><path d="M15 7a2.5 2.5 0 0 1 2 2"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; color: #123524">お問い合わせ</h3>
-<p style="margin: 0; font-size: 15px">お電話・公式LINE・お問い合わせフォームからお気軽にご連絡ください。</p>
-</li>
-<li style="background: #ffffff; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="background: #3E7B27; color: #ffffff; font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 13px; padding: 4px 14px; border-radius: 999px">STEP 02</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"></circle><path d="M2.5 20a5.5 5.5 0 0 1 11 0"></path><path d="M14 4h7v5h-3l-2.5 2V9H14z"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; color: #123524">対面でのヒアリング</h3>
-<p style="margin: 0; font-size: 15px">ご本人の状態や暮らし方、ご予算、ご希望のエリアなどを丁寧に伺います。</p>
-</li>
-<li style="background: #ffffff; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="background: #3E7B27; color: #ffffff; font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 13px; padding: 4px 14px; border-radius: 999px">STEP 03</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l7-3v18"></path><path d="M11 10h5v3"></path><path d="M7 8h1M7 12h1M7 16h1"></path><circle cx="17" cy="17" r="3"></circle><path d="M19.2 19.2L21.5 21.5"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; color: #123524">施設のご紹介・見学</h3>
-<p style="margin: 0; font-size: 15px">条件に合う施設をご提案し、見学の日程調整まで私たちが手配します。</p>
-</li>
-<li style="background: #ffffff; border-radius: 24px; padding: 32px 26px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="background: #3E7B27; color: #ffffff; font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 13px; padding: 4px 14px; border-radius: 999px">STEP 04</span><span style="width: 60px; height: 60px; border-radius: 50%; background: #F4F8EC; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3E7B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path><path d="M14.5 6.5l3.5-.5"></path></svg></span></div>
-<h3 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; color: #123524">ご契約・ご入居</h3>
-<p style="margin: 0; font-size: 15px">ご契約手続きまでサポート。ご入居後のご相談にも対応します。</p>
-</li>
-</ol>
-</div>
-</section>
-
-<!-- ===== MESSAGE ===== -->
-<section class="tg-sec" style="padding: 112px 24px; background: #F4F8EC">
-<div style="max-width: 760px; margin: 0 auto">
-<div style="display: flex; flex-direction: column; gap: 20px; text-align: center; align-items: center">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">MESSAGE</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 34px; color: #123524; line-height: 1.5">私たちの想い</h2>
-<p class="tg-msg-p" style="margin: 0; line-height: 2.1"><span style="display: inline-block">社名の「テツナグ」には、人と人、家族と地域、</span><br><span style="display: inline-block">そして今と未来を“手でつなぐ”という想いを込めています。</span></p>
-<p class="tg-msg-p" style="margin: 0; line-height: 2.1"><span style="display: inline-block">施設選びは、ご本人の人生とご家族の暮らしに関わる大切な選択です。</span><br><span style="display: inline-block">私たちは数字や条件だけでなく、お一人おひとりの想いに耳を傾け、</span><br><span style="display: inline-block">心のこもった介護に出会えるようお手伝いします。</span></p>
-<p class="tg-msg-p" style="margin: 0; line-height: 2.1"><span style="display: inline-block">熊本に根ざした会社として、地域とのつながりを大切にしながら、</span><br><span style="display: inline-block">熊本の介護の未来を支えてまいります。</span></p>
+<section id="flow" class="r2-sec" style="padding: 96px 28px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Flow</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">ご利用の流れ</h2><p style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 22px; color: #3E7B27">ご相談からご契約まで、ご利用は完全無料です。</p><p style="margin: 0; color: #3F473C">ご本人からでも、ご家族からでもご相談いただけます。</p></div>
+<div style="position: relative">
+<div class="r2-line" aria-hidden="true" style="position: absolute; left: 32px; right: 32px; top: 31px; height: 2px; background: #85A947"></div>
+<ol class="r2-four" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; position: relative"><li style="display: flex; flex-direction: column; gap: 12px; position: relative">
+<span style="width: 64px; height: 64px; border-radius: 50%; background: #3E7B27; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span>
+<span style="font-size: 14px; letter-spacing: 0.08em; color: #3E7B27; font-weight: 700">STEP 01</span>
+<h3 style="margin: 0; font-size: 20px">お問い合わせ</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">お電話・公式LINE・お問い合わせフォームからお気軽にご連絡ください。</p>
+</li><li style="display: flex; flex-direction: column; gap: 12px; position: relative">
+<span style="width: 64px; height: 64px; border-radius: 50%; background: #3E7B27; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="8" cy="8" r="3"></circle><path d="M2.5 20a5.5 5.5 0 0 1 11 0"></path><path d="M14 4h7v5h-3l-2.5 2V9H14z"></path></svg></span>
+<span style="font-size: 14px; letter-spacing: 0.08em; color: #3E7B27; font-weight: 700">STEP 02</span>
+<h3 style="margin: 0; font-size: 20px">対面でのヒアリング</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">ご本人の状態や暮らし方、ご予算、ご希望のエリアなどを丁寧に伺います。</p>
+</li><li style="display: flex; flex-direction: column; gap: 12px; position: relative">
+<span style="width: 64px; height: 64px; border-radius: 50%; background: #3E7B27; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 21V6l7-3v18"></path><path d="M11 10h5v3"></path><path d="M7 8h1M7 12h1M7 16h1"></path><circle cx="17" cy="17" r="3"></circle><path d="M19.2 19.2L21.5 21.5"></path></svg></span>
+<span style="font-size: 14px; letter-spacing: 0.08em; color: #3E7B27; font-weight: 700">STEP 03</span>
+<h3 style="margin: 0; font-size: 20px">施設のご紹介・見学</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">条件に合う施設をご提案し、見学の日程調整まで私たちが手配します。</p>
+</li><li style="display: flex; flex-direction: column; gap: 12px; position: relative">
+<span style="width: 64px; height: 64px; border-radius: 50%; background: #1F3A1A; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
+<span style="font-size: 14px; letter-spacing: 0.08em; color: #3E7B27; font-weight: 700">STEP 04</span>
+<h3 style="margin: 0; font-size: 20px">ご契約・ご入居</h3>
+<p style="margin: 0; font-size: 16px; color: #3F473C">ご契約手続きまでサポート。ご入居後のご相談にも対応します。</p>
+</li></ol>
 </div>
 </div>
 </section>
-
-<!-- ===== NEWS ===== -->
-<section id="news" class="tg-sec" style="padding: 112px 24px">
-<div style="max-width: 960px; margin: 0 auto">
-<div style="display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">NEWS</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 34px; color: #123524">お知らせ</h2>
-</div>
-<a href="/news/" style="font-weight: 700; font-size: 15px">一覧を見る →</a>
-</div>
-<ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E0E8D4; font-size: 15px">
-<li style="padding: 18px 0; border-bottom: 1px solid #E0E8D4; display: flex; flex-wrap: wrap; gap: 6px 20px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #2F6420">2026.11.25</span><a href="/news6/" style="color: #3A3F3A; text-decoration: none">「テツナグ 熊本老人ホームナビ」をオープンしました</a></li>
-<li style="padding: 18px 0; border-bottom: 1px solid #E0E8D4; display: flex; flex-wrap: wrap; gap: 6px 20px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #2F6420">2026.08.07</span><a href="/news5/" style="color: #3A3F3A; text-decoration: none">この度の熊本地震により被災された皆さまへ</a></li>
-<li style="padding: 18px 0; border-bottom: 1px solid #E0E8D4; display: flex; flex-wrap: wrap; gap: 6px 20px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #2F6420">2025.12.01</span><a href="/news4/" style="color: #3A3F3A; text-decoration: none">職業紹介事業の許可取得について</a></li>
-<li style="padding: 18px 0; border-bottom: 1px solid #E0E8D4; display: flex; flex-wrap: wrap; gap: 6px 20px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #2F6420">2025.10.09</span><a href="/news3/" style="color: #3A3F3A; text-decoration: none">『こども食堂応援プロジェクト』が始まりました</a></li>
-<li style="padding: 18px 0; border-bottom: 1px solid #E0E8D4; display: flex; flex-wrap: wrap; gap: 6px 20px"><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; color: #2F6420">2025.08.19</span><a href="/news2/" style="color: #3A3F3A; text-decoration: none">公式LINEからご相談いただけます！</a></li>
-</ul>
+<section class="r2-sec" style="padding: 104px 28px; background: #ffffff">
+<div class="r2-two" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 4fr 7fr; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Message</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">私たちの想い</h2></div>
+<div class="r2-msg" style="display: flex; flex-direction: column; gap: 22px; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 21px; line-height: 2.1">
+<p style="margin: 0"><span style="display: inline-block">社名の「テツナグ」には、人と人、家族と地域、</span><br><span style="display: inline-block">そして今と未来を“手でつなぐ”という想いを込めています。</span></p>
+<p style="margin: 0"><span style="display: inline-block">施設選びは、ご本人の人生とご家族の暮らしに関わる大切な選択です。</span><br><span style="display: inline-block">私たちは数字や条件だけでなく、お一人おひとりの想いに耳を傾け、</span><br><span style="display: inline-block">心のこもった介護に出会えるようお手伝いします。</span></p>
+<p style="margin: 0"><span style="display: inline-block">熊本に根ざした会社として、地域とのつながりを大切にしながら、</span><br><span style="display: inline-block">熊本の介護の未来を支えてまいります。</span></p>
 </div>
 </div>
 </section>
-
-<!-- ===== COMPANY ===== -->
-<section id="company" class="tg-sec" style="padding: 112px 24px; background: #F4F8EC">
-<div style="max-width: 960px; margin: 0 auto">
-<div style="display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">COMPANY</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 34px; color: #123524">会社案内</h2>
+<section id="news" class="r2-sec" style="padding: 96px 28px">
+<div class="r2-two" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">News</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 32px; line-height: 1.5; color: #1F3A1A">お知らせ</h2></div><a href="/news/" style="font-weight: 700; font-size: 16px">一覧を見る →</a></div>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #DDE4D3; font-size: 16px"><li style="padding: 18px 0; border-top: 1px solid #DDE4D3; display: flex; flex-wrap: wrap; gap: 4px 20px"><span style="color: #5E665A; font-size: 15px; min-width: 96px">2026.11.25</span><a href="/news6/" style="color: #1F3A1A">「テツナグ 熊本老人ホームナビ」をオープンしました</a></li><li style="padding: 18px 0; border-top: 1px solid #DDE4D3; display: flex; flex-wrap: wrap; gap: 4px 20px"><span style="color: #5E665A; font-size: 15px; min-width: 96px">2026.08.07</span><a href="/news5/" style="color: #1F3A1A">この度の熊本地震により被災された皆さまへ</a></li><li style="padding: 18px 0; border-top: 1px solid #DDE4D3; display: flex; flex-wrap: wrap; gap: 4px 20px"><span style="color: #5E665A; font-size: 15px; min-width: 96px">2025.12.01</span><a href="/news4/" style="color: #1F3A1A">職業紹介事業の許可取得について</a></li><li style="padding: 18px 0; border-top: 1px solid #DDE4D3; display: flex; flex-wrap: wrap; gap: 4px 20px"><span style="color: #5E665A; font-size: 15px; min-width: 96px">2025.10.09</span><a href="/news3/" style="color: #1F3A1A">『こども食堂応援プロジェクト』が始まりました</a></li><li style="padding: 18px 0; border-top: 1px solid #DDE4D3; display: flex; flex-wrap: wrap; gap: 4px 20px"><span style="color: #5E665A; font-size: 15px; min-width: 96px">2025.08.19</span><a href="/news2/" style="color: #1F3A1A">公式LINEからご相談いただけます！</a></li></ul>
 </div>
-<dl class="tg-dl" style="margin: 0; display: grid; grid-template-columns: 160px minmax(0, 1fr); font-size: 15px; background: #ffffff; border-radius: 24px; padding: 16px 40px 24px">
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">会社名</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">株式会社Tetsunagu（テツナグ）</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">代表者</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">代表取締役　甲斐 一生</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">設立</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">2025年8月</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">資本金</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">500万円</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">所在地</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">〒862-0976<br>熊本県熊本市中央区九品寺1-16-8 シティライフ九品寺205</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">TEL</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">096-288-2115（受付時間 9:00〜19:00）</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">事業内容</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">老人ホーム紹介事業<br>老人ホーム検索サイト「テツナグ 熊本老人ホームナビ」の運営<br>人材紹介事業（看護師・介護士・保育士をはじめとするエッセンシャルワーカーの有料職業紹介）</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">許可・届出</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">有料職業紹介事業 許可番号 43-ユ-300300<br>高齢者住まい事業者団体連合会「紹介事業 届出公表制度」届出番号 24-0863</dd>
-<dt style="padding: 16px 0; border-bottom: 1px solid #E0E8D4; font-weight: 700; color: #2F6420">取引銀行</dt><dd style="margin: 0; padding: 16px 0; border-bottom: 1px solid #E0E8D4">三井住友銀行／熊本第一信用金庫</dd>
-</dl>
+<div id="company" style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Company</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 32px; line-height: 1.5; color: #1F3A1A">会社案内</h2></div>
+<dl class="r2-dl" style="margin: 0; display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 20px; font-size: 16px; border-bottom: 1px solid #DDE4D3"><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">会社名</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">株式会社Tetsunagu（テツナグ）</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">代表者</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">代表取締役　甲斐 一生</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">設立</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">2025年8月</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">資本金</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">500万円</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">所在地</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">〒862-0976<br>熊本県熊本市中央区九品寺1-16-8 シティライフ九品寺205</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">TEL</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">096-288-2115（受付時間 9:00〜19:00）</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">事業内容</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">老人ホーム紹介事業<br>老人ホーム検索サイト「テツナグ 熊本老人ホームナビ」の運営<br>人材紹介事業（看護師・介護士・保育士をはじめとするエッセンシャルワーカーの有料職業紹介）</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">許可・届出</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">有料職業紹介事業 許可番号 43-ユ-300300<br>高齢者住まい事業者団体連合会「紹介事業 届出公表制度」届出番号 24-0863</dd><dt style="padding: 14px 0; border-top: 1px solid #DDE4D3; font-weight: 700; color: #2F6420">取引銀行</dt><dd style="margin: 0; padding: 14px 0; border-top: 1px solid #DDE4D3">三井住友銀行／熊本第一信用金庫</dd></dl>
 </div>
 </div>
 </section>
-
-<!-- ===== RECRUIT ===== -->
-<section id="recruit" class="tg-recruit-sec" style="padding: 112px 24px">
-<div class="tg-recruit" style="max-width: 1200px; margin: 0 auto; background: #85A947; border-radius: 32px; padding: 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #123524; letter-spacing: 0.25em; font-size: 14px">RECRUIT</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 32px; color: #123524">共に未来をつなぐ仲間を募集しています</h2>
-<p style="margin: 0; color: #123524">私たちのミッションに共感し、熊本の介護の未来を一緒につくっていける方をお待ちしています。</p>
+<section id="recruit" class="r2-sec" style="padding: 0 28px 96px">
+<div class="r2-two" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 7fr 5fr; background: #3E7B27; color: #ffffff; border-radius: 28px; overflow: hidden">
+<div style="padding: 56px 48px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #DDEBC8">Recruit</p>
+<h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 32px; line-height: 1.5; color: #ffffff">共に未来をつなぐ仲間を募集しています</h2>
+<p style="margin: 0">私たちのミッションに共感し、熊本の介護の未来を一緒につくっていける方をお待ちしています。</p>
+<a href="/recruit/" style="background: #E9B949; color: #1F3A1A; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 12px">採用情報を見る →</a>
 </div>
-<a href="/recruit/" style="background: #123524; color: #ffffff; text-decoration: none; padding: 18px 36px; border-radius: 999px; font-weight: 700">採用情報を見る →</a>
+<img src="/assets/img/recruit.jpg" alt="" style="width: 100%; height: 100%; min-height: 280px; object-fit: cover; object-position: 52% 60%; display: block">
 </div>
 </section>
-
-<!-- ===== CONTACT ===== -->
-<section id="contact" class="tg-sec" style="padding: 112px 24px; background: #F4F8EC">
-<div style="max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Quicksand', sans-serif; font-weight: 700; color: #3E7B27; letter-spacing: 0.25em; font-size: 14px">CONTACT</p>
-<h2 class="tg-h2" style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 36px; color: #123524">お問い合わせ・ご相談</h2>
-<p style="margin: 0; font-size: 15px">老人ホーム紹介のご相談・ご利用は<strong style="color: #3E7B27">無料</strong>です。<br>ご本人さま・ご家族さま、どちらからでもお気軽にご相談ください。</p>
+<section id="contact" class="r2-sec" style="padding: 96px 28px; background: #ffffff">
+<div class="r2-two" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 14px; letter-spacing: 0.12em; color: #3E7B27">Contact</p><h2 class="r2-h2" style="margin: 0; font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 38px; line-height: 1.5; color: #1F3A1A">お問い合わせ・ご相談</h2></div>
+<p style="margin: 0; color: #3F473C">老人ホーム紹介のご相談・ご利用は<strong style="color: #3E7B27">無料</strong>です。<br>ご本人さま・ご家族さま、どちらからでもお気軽にご相談ください。</p>
+<a href="tel:0962882115" style="display: flex; flex-direction: column; text-decoration: none; color: #1F3A1A; padding: 22px 24px; border: 2px solid #3E7B27; border-radius: 16px"><span style="font-size: 15px; color: #5E665A">お電話でのご相談</span><span style="font-weight: 700; font-size: 34px; line-height: 1.3">096-288-2115</span><span style="font-size: 14px; color: #5E665A">受付時間 9:00〜19:00</span></a>
+<a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="display: flex; flex-direction: column; text-decoration: none; color: #ffffff; background: #3E7B27; padding: 22px 24px; border-radius: 16px"><span style="font-size: 15px">24時間いつでも</span><span style="font-family: 'Kiwi Maru', serif; font-weight: 500; font-size: 26px">公式LINEで相談する</span></a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<a href="tel:0962882115" style="background: #ffffff; border-radius: 20px; padding: 24px; text-decoration: none; color: #123524; display: flex; flex-direction: column; gap: 4px; align-items: center"><span style="font-size: 14px; color: #5B665B">お電話でのご相談</span><span style="font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 28px">096-288-2115</span><span style="font-size: 13px; color: #5B665B">受付時間 9:00〜19:00</span></a>
-<a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="background: #3E7B27; border-radius: 20px; padding: 24px; text-decoration: none; color: #ffffff; display: flex; flex-direction: column; gap: 4px; align-items: center; justify-content: center"><span style="font-size: 14px">24時間いつでも</span><span style="font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; font-size: 24px">公式LINEで相談する</span></a>
+<form id="tg-contact-form" action="https://formspree.io/f/xvkaovew" method="POST" style="background: #FAFBF6; border: 1px solid #DDE4D3; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div class="r2-two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="r2-name" style="font-weight: 700; font-size: 15px">お名前 <span style="color: #A3281E">*</span></label><input id="r2-name" name="お名前" class="r2-input" type="text" required autocomplete="name" placeholder="熊本 太郎"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="r2-kana" style="font-weight: 700; font-size: 15px">フリガナ</label><input id="r2-kana" name="フリガナ" class="r2-input" type="text" placeholder="クマモト タロウ"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="r2-tel" style="font-weight: 700; font-size: 15px">電話番号 <span style="color: #A3281E">*</span></label><input id="r2-tel" name="電話番号" class="r2-input" type="tel" required autocomplete="tel" placeholder="096-000-0000"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="r2-mail" style="font-weight: 700; font-size: 15px">メールアドレス <span style="color: #A3281E">*</span></label><input id="r2-mail" name="email" class="r2-input" type="email" required autocomplete="email" placeholder="example@mail.com"></div>
 </div>
-<form id="tg-contact-form" class="tg-form" action="https://formspree.io/f/xvkaovew" method="POST" style="background: #ffffff; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 22px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="tg-name" style="font-weight: 700; font-size: 14px">お名前 <span style="color: #B3261E">*</span></label><input id="tg-name" name="お名前" class="tg-input" type="text" required autocomplete="name" placeholder="熊本 太郎"></div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="tg-kana" style="font-weight: 700; font-size: 14px">フリガナ</label><input id="tg-kana" name="フリガナ" class="tg-input" type="text" placeholder="クマモト タロウ"></div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="tg-tel" style="font-weight: 700; font-size: 14px">電話番号 <span style="color: #B3261E">*</span></label><input id="tg-tel" name="電話番号" class="tg-input" type="tel" required autocomplete="tel" placeholder="096-000-0000"></div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="tg-mail" style="font-weight: 700; font-size: 14px">メールアドレス <span style="color: #B3261E">*</span></label><input id="tg-mail" name="email" class="tg-input" type="email" required autocomplete="email" placeholder="example@mail.com"></div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="tg-who" style="font-weight: 700; font-size: 14px">ご相談者さま</label><select id="tg-who" name="ご相談者さま" class="tg-input"><option>ご本人</option><option>ご家族</option><option>ケアマネジャー・医療関係者</option><option>その他</option></select></div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="tg-msg" style="font-weight: 700; font-size: 14px">ご相談内容</label><textarea id="tg-msg" name="ご相談内容" class="tg-input" rows="5" placeholder="ご希望のエリア、ご予算、入居時期など、分かる範囲でご記入ください。"></textarea></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="r2-who" style="font-weight: 700; font-size: 15px">ご相談者さま</label><select id="r2-who" name="ご相談者さま" class="r2-input"><option>ご本人</option><option>ご家族</option><option>ケアマネジャー・医療関係者</option><option>その他</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="r2-msg" style="font-weight: 700; font-size: 15px">ご相談内容</label><textarea id="r2-msg" name="ご相談内容" class="r2-input" rows="5" placeholder="ご希望のエリア、ご予算、入居時期など、分かる範囲でご記入ください。"></textarea></div>
 <input type="hidden" name="_subject" value="【ホームページ】お問い合わせがありました">
 <div class="tg-hp" aria-hidden="true"><label>空欄のままにしてください<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
 <p id="tg-form-status" class="tg-form-status" role="status" hidden></p>
-<button type="submit" style="align-self: center; background: #3E7B27; color: #ffffff; border: none; padding: 18px 56px; border-radius: 999px; font-weight: 700; font-size: 16px; font-family: inherit; cursor: pointer; min-height: 56px">送信する</button>
-<p style="margin: 0; text-align: center; font-size: 13px; color: #5B665B">送信いただいた情報は<a href="/privacy-policy/">プライバシーポリシー</a>に基づき適切に管理いたします。</p>
+<button type="submit" style="align-self: flex-start; background: #3E7B27; color: #ffffff; border: none; padding: 16px 48px; border-radius: 12px; font-weight: 700; font-size: 17px; font-family: inherit; cursor: pointer; min-height: 56px">送信する</button>
+<p style="margin: 0; font-size: 14px; color: #5E665A">送信いただいた情報は<a href="/privacy-policy/">プライバシーポリシー</a>に基づき適切に管理いたします。</p>
 </form>
 </div>
 </section>
-
-<!-- ===== Footer ===== -->
-<footer class="tg-footer" style="background: #123524; color: #DCE8C6; padding: 64px 24px 32px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<footer class="r2-foot" style="background: #1F3A1A; color: #DCE6D0; padding: 64px 28px 32px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 12px">
-<div style="align-self: flex-start; background: #ffffff; border-radius: 14px; padding: 10px 16px"><img src="/assets/img/logo.png" alt="テツナグ 老人ホーム紹介センター" style="height: 48px; width: auto; display: block"></div>
-<p style="margin: 0; font-size: 14px">株式会社Tetsunagu<br>〒862-0976 熊本県熊本市中央区九品寺1-16-8<br>シティライフ九品寺205<br>TEL 096-288-2115（9:00〜19:00）</p>
+<span style="align-self: flex-start; background: #ffffff; border-radius: 12px; padding: 10px 16px"><img src="/assets/img/logo.png" alt="テツナグ 老人ホーム紹介センター" style="height: 46px; width: auto; display: block"></span>
+<p style="margin: 0; font-size: 15px">株式会社Tetsunagu<br>〒862-0976 熊本県熊本市中央区九品寺1-16-8<br>シティライフ九品寺205<br>TEL 096-288-2115（9:00〜19:00）</p>
 </div>
-<nav aria-label="フッターナビゲーション" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 48px; font-size: 14px">
-<a href="#top" style="color: #DCE8C6; text-decoration: none">トップ</a>
-<a href="#company" style="color: #DCE8C6; text-decoration: none">会社案内</a>
-<a href="#service" style="color: #DCE8C6; text-decoration: none">事業内容</a>
-<a href="/news/" style="color: #DCE8C6; text-decoration: none">お知らせ</a>
-<a href="#flow" style="color: #DCE8C6; text-decoration: none">ご利用の流れ</a>
-<a href="/recruit/" style="color: #DCE8C6; text-decoration: none">採用情報</a>
-<a href="#contact" style="color: #DCE8C6; text-decoration: none">お問い合わせ</a>
-<a href="/privacy-policy/" style="color: #DCE8C6; text-decoration: none">プライバシーポリシー</a>
-<a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener" style="color: #DCE8C6; text-decoration: none">熊本老人ホームナビ ↗</a>
-</nav>
+<nav aria-label="フッターナビゲーション" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 48px; font-size: 15px"><a href="#top" style="color: #DCE6D0; text-decoration: none">トップ</a><a href="#company" style="color: #DCE6D0; text-decoration: none">会社案内</a><a href="#service" style="color: #DCE6D0; text-decoration: none">事業内容</a><a href="/news/" style="color: #DCE6D0; text-decoration: none">お知らせ</a><a href="#flow" style="color: #DCE6D0; text-decoration: none">ご利用の流れ</a><a href="/recruit/" style="color: #DCE6D0; text-decoration: none">採用情報</a><a href="#contact" style="color: #DCE6D0; text-decoration: none">お問い合わせ</a><a href="/privacy-policy/" style="color: #DCE6D0; text-decoration: none">プライバシーポリシー</a><a href="https://tetsunagu-home.jp/" target="_blank" rel="noopener" style="color: #DCE6D0; text-decoration: none">熊本老人ホームナビ ↗</a></nav>
 </div>
-<p style="margin: 0; padding-top: 24px; border-top: 1px solid rgba(220,232,198,0.25); font-size: 12px; text-align: center">© 2026 Tetsunagu Co., Ltd.</p>
+<p style="margin: 0; padding-top: 24px; border-top: 1px solid #3C5A33; font-size: 13px">© 2026 Tetsunagu Co., Ltd.</p>
 </div>
 </footer>
-
-<div class="tg-mbar" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 10px 12px; background: rgba(255,255,255,0.97); box-shadow: 0 -4px 20px rgba(18,53,36,0.12)">
-<a href="tel:0962882115" style="min-height: 56px; border-radius: 14px; border: 2px solid #3E7B27; background: #ffffff; color: #123524; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.3"><span style="font-weight: 700; font-size: 15px">電話で相談</span><span style="font-size: 11px; color: #4A554A">9:00〜19:00</span></a>
-<a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="min-height: 56px; border-radius: 14px; background: #3E7B27; color: #ffffff; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.3"><span style="font-weight: 700; font-size: 15px">LINEで相談</span><span style="font-size: 11px">24時間受付・無料</span></a>
+<div class="r2-mbar" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 10px 12px; background: rgba(255,255,255,0.97); box-shadow: 0 -4px 20px rgba(31,58,26,0.14)">
+<a href="tel:0962882115" style="min-height: 56px; border-radius: 12px; border: 2px solid #3E7B27; background: #ffffff; color: #1F3A1A; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.3"><span style="font-weight: 700; font-size: 15px">電話で相談</span><span style="font-size: 11px">9:00〜19:00</span></a>
+<a href="https://lin.ee/AflcJRp" target="_blank" rel="noopener" style="min-height: 56px; border-radius: 12px; background: #3E7B27; color: #ffffff; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.3"><span style="font-weight: 700; font-size: 15px">LINEで相談</span><span style="font-size: 11px">24時間受付・無料</span></a>
 </div>
-
 </div>
 <script>
 (function(){
-  var b=document.querySelector('.tg-burger'),m=document.getElementById('tg-mmenu');
-  if(b&&m){
-    function set(o){m.hidden=!o;b.classList.toggle('is-open',o);b.setAttribute('aria-expanded',String(o));}
+  var b=document.querySelector('.r2-burger'),m=document.getElementById('r2-mmenu');
+  if(b&&m){function set(o){m.hidden=!o;b.classList.toggle('is-open',o);b.setAttribute('aria-expanded',String(o));}
     b.addEventListener('click',function(){set(m.hidden);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
-  }
-
-  var blocks=document.querySelectorAll('#numbers [data-anim]');
-  if(blocks.length){
+    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});}
+  var sec=document.getElementById('numbers');
+  if(sec){
     var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function paint(root,e){
-      root.querySelectorAll('[data-count]').forEach(function(el){el.textContent=(parseFloat(el.dataset.count)*e).toFixed(parseInt(el.dataset.dec,10));});
-      root.querySelectorAll('[data-ring]').forEach(function(el){var c=parseFloat(el.dataset.c);el.style.strokeDashoffset=(c*(1-parseFloat(el.dataset.ring)/100*e)).toFixed(2);});
-      root.querySelectorAll('[data-bar]').forEach(function(el){el.style.width=(parseFloat(el.dataset.bar)*e).toFixed(1)+'%';});
-      root.querySelectorAll('[data-donut]').forEach(function(el){var c=parseFloat(el.dataset.c);el.setAttribute('stroke-dasharray',(c*parseFloat(el.dataset.donut)/100*e).toFixed(2)+' '+c);});
+    var cs=sec.querySelectorAll('[data-count]'),bs=sec.querySelectorAll('[data-bar]'),ds=sec.querySelectorAll('[data-day]');
+    var C={off:['#EEF2E8','#5E665A'],on:['#3E7B27','#ffffff'],mark:['#E9B949','#1F3A1A'],end:['#1F3A1A','#ffffff']};
+    function paint(e){
+      cs.forEach(function(el){el.textContent=(parseFloat(el.dataset.count)*e).toFixed(parseInt(el.dataset.dec,10));});
+      bs.forEach(function(el){el.style.width=(parseFloat(el.dataset.bar)*e).toFixed(1)+'%';});
+      var filled=Math.round(19*e);
+      ds.forEach(function(el){var n=parseInt(el.dataset.day,10),k=n<=filled?(el.dataset.kind||'on'):'off';el.style.background=C[k][0];el.style.color=C[k][1];});
     }
-    function run(root){var st=null;function step(ts){if(st===null)st=ts;var t=Math.min(1,(ts-st)/1600);paint(root,1-Math.pow(1-t,3));if(t<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
     if(!reduce&&'IntersectionObserver' in window){
+      paint(0);
       var io=new IntersectionObserver(function(es){
-        es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);run(en.target);});
-      },{threshold:0.35});
-      blocks.forEach(function(bl){paint(bl,0);io.observe(bl);});
+        if(!es.some(function(x){return x.isIntersecting;}))return;
+        io.disconnect();var st=null;
+        function step(ts){if(st===null)st=ts;var t=Math.min(1,(ts-st)/1900);paint(1-Math.pow(1-t,2));if(t<1)requestAnimationFrame(step);}
+        requestAnimationFrame(step);
+      },{threshold:0.15});
+      io.observe(sec);
     }
   }
   var f=document.getElementById('tg-contact-form');
   if(f){
-    var st=document.getElementById('tg-form-status'),btn=f.querySelector('button[type="submit"]');
+    var stt=document.getElementById('tg-form-status'),btn=f.querySelector('button[type="submit"]');
     f.addEventListener('submit',function(e){
       e.preventDefault();
       if(f.querySelector('[name="_gotcha"]').value){return;}
-      btn.disabled=true;btn.textContent='送信中…';st.hidden=true;
+      btn.disabled=true;btn.textContent='送信中…';stt.hidden=true;
       fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
-        .then(function(r){if(!r.ok)throw new Error();
-          f.reset();st.dataset.state='ok';
-          st.textContent='送信が完了しました。担当者より折り返しご連絡いたします。';})
-        .catch(function(){st.dataset.state='error';
-          st.textContent='送信できませんでした。お手数ですが、お電話（096-288-2115）または公式LINEからご連絡ください。';})
-        .finally(function(){st.hidden=false;btn.disabled=false;btn.textContent='送信する';});
+        .then(function(r){if(!r.ok)throw new Error();f.reset();stt.dataset.state='ok';stt.textContent='送信が完了しました。担当者より折り返しご連絡いたします。';})
+        .catch(function(){stt.dataset.state='error';stt.textContent='送信できませんでした。お手数ですが、お電話（096-288-2115）または公式LINEからご連絡ください。';})
+        .finally(function(){stt.hidden=false;btn.disabled=false;btn.textContent='送信する';});
     });
   }
 })();
